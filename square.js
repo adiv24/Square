@@ -20,6 +20,14 @@ function addSquare(){
   square.style.top = parseInt(Math.random()*250) + "px";
   square.style.backgroundColor = getRandomColor();
   squareArea.append(square);
+  square.onclick = function(){
+    if(square.style.zIndex == 1){
+      square.remove();
+    } else {
+      document.querySelectorAll(".square").forEach(s => s.style.zIndex = 0);
+      square.style.zIndex = 1;
+    }
+  }
 }
 function changeColors(){
   let squares = document.querySelectorAll(".square");
