@@ -24,3 +24,7 @@ function addSquare(){
   square.style.backgroundColor = getRandomColor();
   squareArea.append(square);
 }
+function changeColors(){
+  let squares = document.querySelectorAll(".square");
+  squares.forEach(square => square.style.backgroundColor = getRandomColor());
+}
