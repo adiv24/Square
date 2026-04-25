@@ -16,6 +16,9 @@ function getRandomColor(){
 function addSquare(){
   let square = document.createElement("div");
   square.className = "square";
+  let size = parseInt(Math.random()*11) + 45 + "px";
+  square.style.width = size;
+  square.style.height = size;
   square.style.left = parseInt(Math.random()*650) + "px";
   square.style.top = parseInt(Math.random()*250) + "px";
   square.style.backgroundColor = getRandomColor();
